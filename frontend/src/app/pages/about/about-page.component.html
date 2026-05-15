@@ -1,0 +1,26 @@
+﻿<section class="about-hero">
+  <div>
+    <p class="eyebrow">About the podcast</p>
+    <h1>Modern podcast stories for creators and producers</h1>
+    <p>Discover the process behind audio storytelling, production workflows, and the people shaping the sound of modern podcasts.</p>
+  </div>
+</section>
+
+<section class="about-host" *ngIf="hostProfile">
+  <div class="about-host__card">
+    <div class="about-host__avatar">
+      <span>{{ hostProfile.name.charAt(0) }}</span>
+    </div>
+    <div>
+      <p class="about-host__subtitle">Host</p>
+      <h2>{{ hostProfile.name }}</h2>
+      <p class="about-host__role">{{ hostProfile.role }}</p>
+    </div>
+  </div>
+  <div class="about-host__bio">
+    <p>{{ hostProfile.bio }}</p>
+    <div class="about-host__links">
+      <a *ngFor="let link of hostProfile.socialLinks" href="{{ link.url }}" target="_blank" rel="noreferrer">{{ link.label }}</a>
+    </div>
+  </div>
+</section>

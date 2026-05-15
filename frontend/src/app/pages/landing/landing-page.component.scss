@@ -1,0 +1,71 @@
+﻿.landing-hero {
+  display: grid;
+  gap: 2rem;
+  padding: 2rem;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: var(--shadow);
+}
+
+.landing-hero__content {
+  max-width: 680px;
+}
+
+.landing-hero .eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.landing-hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 3vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.landing-hero p {
+  margin: 0 0 1.5rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+.landing-hero__meta {
+  display: flex;
+  gap: 1rem;
+  color: var(--text-muted);
+}
+
+.landing-recommended {
+  margin-top: 3rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.recommended-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.section-heading h2 {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .landing-hero {
+    padding: 1.5rem;
+  }
+
+  .landing-recommended {
+    margin-top: 2rem;
+  }
+}

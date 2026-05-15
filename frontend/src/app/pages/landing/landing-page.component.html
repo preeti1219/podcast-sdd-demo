@@ -1,0 +1,31 @@
+﻿<section class="landing-hero" *ngIf="featuredEpisode">
+  <div class="landing-hero__content">
+    <span class="eyebrow">Featured episode</span>
+    <h1>{{ featuredEpisode.title }}</h1>
+    <p>{{ featuredEpisode.description }}</p>
+    <div class="landing-hero__meta">
+      <span>{{ featuredEpisode.publishDate }}</span>
+      <span>{{ featuredEpisode.duration }}</span>
+    </div>
+  </div>
+  <app-feature-card
+    [title]="featuredEpisode.title"
+    [subtitle]="featuredEpisode.host"
+    [description]="featuredEpisode.details"
+    [buttonLabel]="'Listen now'"
+  ></app-feature-card>
+</section>
+
+<section class="landing-recommended" *ngIf="recommendedEpisodes.length > 0">
+  <div class="section-heading">
+    <p class="eyebrow">Recommended</p>
+    <h2>Handpicked for you</h2>
+  </div>
+  <div class="recommended-grid">
+    <app-episode-card
+      *ngFor="let episode of recommendedEpisodes"
+      [episode]="episode"
+      (selected)="onRecommendedSelected($event)"
+    ></app-episode-card>
+  </div>
+</section>

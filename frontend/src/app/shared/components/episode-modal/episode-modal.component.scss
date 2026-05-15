@@ -1,0 +1,70 @@
+﻿.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 5, 18, 0.8);
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  z-index: 20;
+}
+
+.modal-card {
+  width: min(780px, 100%);
+  background: rgba(10, 12, 24, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 32px;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  cursor: pointer;
+}
+
+.modal-content h2 {
+  margin: 0 0 0.5rem;
+}
+
+.modal-meta {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+}
+
+.modal-section {
+  margin: 0 0 1.5rem;
+  line-height: 1.75;
+}
+
+.modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.modal-tags span {
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(138, 124, 255, 0.12);
+  color: #d4cbff;
+  font-size: 0.9rem;
+}
+
+.modal-action {
+  padding: 0.9rem 1.4rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), #ff7caa);
+  color: white;
+  cursor: pointer;
+}

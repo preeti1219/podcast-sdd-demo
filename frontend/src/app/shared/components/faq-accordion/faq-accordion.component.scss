@@ -1,0 +1,39 @@
+﻿.faq-accordion {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq-accordion__item {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+.faq-accordion__button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border: none;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  text-align: left;
+}
+
+.faq-accordion__button:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.faq-accordion__icon {
+  font-size: 1.4rem;
+}
+
+.faq-accordion__panel {
+  padding: 0 1.25rem 1rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+}

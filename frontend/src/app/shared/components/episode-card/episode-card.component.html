@@ -1,0 +1,15 @@
+﻿<article class="episode-card" (click)="selectEpisode()">
+  <div class="episode-card__header">
+    <div>
+      <p class="episode-card__label">{{ episode.publishDate }} • {{ episode.duration }}</p>
+      <h3>{{ episode.title }}</h3>
+    </div>
+    <span class="episode-card__badge" *ngIf="episode.recommended">Recommended</span>
+  </div>
+
+  <p class="episode-card__description">{{ episode.description }}</p>
+
+  <button type="button" class="episode-card__button" (click)="selectEpisode(); $event.stopPropagation()">
+    View details
+  </button>
+</article>

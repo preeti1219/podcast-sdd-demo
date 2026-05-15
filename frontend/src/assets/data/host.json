@@ -1,0 +1,10 @@
+﻿{
+  "name": "Maya Chen",
+  "role": "Host & Creative Producer",
+  "bio": "Maya is a storyteller and podcast producer who helps creative teams turn ideas into immersive audio experiences.",
+  "photo": "",
+  "socialLinks": [
+    { "label": "Website", "url": "https://example.com" },
+    { "label": "LinkedIn", "url": "https://linkedin.com" }
+  ]
+}

@@ -1,0 +1,14 @@
+﻿<div class="modal-backdrop" (click)="onBackdropClick()" *ngIf="isOpen && episode">
+  <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title" (click)="$event.stopPropagation()">
+    <button #closeButton type="button" class="modal-close" (click)="closeModal()" aria-label="Close episode details">×</button>
+    <div class="modal-content">
+      <h2 id="modal-title">{{ episode.title }}</h2>
+      <p class="modal-meta">{{ episode.publishDate }} • {{ episode.duration }}</p>
+      <p class="modal-section">{{ episode.details }}</p>
+      <div class="modal-tags">
+        <span *ngFor="let tag of episode.tags">#{{ tag }}</span>
+      </div>
+      <button type="button" class="modal-action" (click)="closeModal()">Close</button>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,15 @@
+﻿<section class="faq-accordion">
+  <div *ngFor="let item of items; trackBy: trackByQuestion" class="faq-accordion__item">
+    <button
+      class="faq-accordion__button"
+      type="button"
+      [attr.aria-expanded]="item.expanded"
+      (click)="toggle(item)">
+      <span>{{ item.question }}</span>
+      <span class="faq-accordion__icon">{{ item.expanded ? "−" : "+" }}</span>
+    </button>
+    <div class="faq-accordion__panel" *ngIf="item.expanded" role="region">
+      <p>{{ item.answer }}</p>
+    </div>
+  </div>
+</section>

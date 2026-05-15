@@ -1,0 +1,78 @@
+﻿.about-hero {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.about-hero .eyebrow {
+  margin: 0;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.about-hero h1 {
+  margin: 0.5rem 0 0.75rem;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.about-hero p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.about-host {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.about-host__card {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.5rem;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-host__avatar {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 1rem;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #6d63ff, #ff7caa);
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.about-host__subtitle {
+  margin: 0 0 0.25rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.about-host__role {
+  margin: 0.5rem 0 0;
+  color: var(--accent);
+}
+
+.about-host__bio {
+  padding: 1.5rem;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-host__links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.about-host__links a {
+  color: var(--accent);
+}

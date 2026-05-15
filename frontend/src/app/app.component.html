@@ -1,0 +1,19 @@
+﻿<header class="app-header">
+  <div class="app-brand">
+    <span class="brand-logo">●</span>
+    <div>
+      <p class="eyebrow">Podcast Studio</p>
+      <h1>SDD Demo</h1>
+    </div>
+  </div>
+  <nav class="app-nav">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+    <a routerLink="/episodes" routerLinkActive="active">Episodes</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+    <a routerLink="/faq" routerLinkActive="active">FAQ</a>
+  </nav>
+</header>
+
+<main class="app-main">
+  <router-outlet></router-outlet>
+</main>

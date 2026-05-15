@@ -1,0 +1,21 @@
+﻿<section class="episodes-hero">
+  <div>
+    <p class="eyebrow">Episodes</p>
+    <h1>Twenty immersive podcast episodes</h1>
+    <p>Browse the full catalog and open any episode to view details in a modal.</p>
+  </div>
+</section>
+
+<section class="episodes-grid">
+  <app-episode-card
+    *ngFor="let episode of episodes; trackBy: trackByEpisode"
+    [episode]="episode"
+    (selected)="openEpisode($event)">
+  </app-episode-card>
+</section>
+
+<app-episode-modal
+  [episode]="selectedEpisode"
+  [isOpen]="isModalOpen"
+  (closed)="closeModal()">
+</app-episode-modal>
